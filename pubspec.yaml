@@ -1,0 +1,219 @@
+name: eventpass_mobile
+description: "aplikasi admin eventpass mobile untuk manajemen tiket acara"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# ============================================================================
+# Version Configuration
+# ============================================================================
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+# ============================================================================
+# Dart SDK Environment
+# ============================================================================
+# Specifies the Dart SDK version constraint for this project
+environment:
+  sdk: ^3.9.2
+
+# ============================================================================
+# Dependencies
+# ============================================================================
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  # ----------------------------------------------------------------------------
+  # Core Flutter SDK
+  # ----------------------------------------------------------------------------
+  flutter:
+    sdk: flutter
+
+  # ----------------------------------------------------------------------------
+  # UI & Design Dependencies
+  # ----------------------------------------------------------------------------
+  # iOS style icons for Flutter applications
+  cupertino_icons: ^1.0.8
+  
+  # Google Fonts integration for custom typography
+  google_fonts: ^6.3.3
+
+  # Business Logic Component - implements BLoC design pattern
+  flutter_bloc: ^9.1.1
+  
+  # Concurrency handling for BLoC events
+  bloc_concurrency: ^0.3.0
+  
+  # Value equality for better object comparison (used with BLoC)
+  equatable: ^2.0.7
+
+  # HTTP client for making network requests
+  http: ^1.5.0
+  
+  # Network connectivity monitoring
+  connectivity_plus: ^7.0.0
+
+  # Functional programming (Either, Option types) for error handling
+  dartz: ^0.10.1
+  
+  # Persistent key-value storage for user preferences
+  shared_preferences: ^2.5.4
+  
+  # SQLite database for local data persistence
+  sqflite: ^2.4.2
+
+  # Internationalization and date formatting utilities
+  intl: ^0.20.2
+
+  # Image picker from camera/gallery
+  image_picker: ^1.2.1
+  
+  # Image processing and manipulation library
+  image: ^4.2.0
+  
+  # File picker for selecting files from device storage
+  file_picker: ^10.3.8
+  
+  # Widget to image conversion utility
+  widgets_to_image: ^2.0.1
+  
+  # Screenshot capture functionality
+  screenshot: ^3.0.0
+
+  # QR code generator widget
+  qr_flutter: ^4.1.0
+  
+  # QR code data structure and generation
+  qr: ^3.0.2
+  
+  # QR code scanner with camera integration
+  mobile_scanner: ^7.1.4
+
+  # Share content to other apps
+  share_plus: ^12.0.1
+  
+  # Launch URLs in external browser or apps
+  url_launcher: ^6.3.1
+
+  # Archive compression and decompression (ZIP, TAR, etc.)
+  archive: ^4.0.7
+  
+  # System permissions handler (camera, storage, etc.)
+  permission_handler: ^12.0.1
+  
+  # Platform-specific path provider (documents, temporary, etc.)
+  path_provider: ^2.1.5
+  
+  # Cross-platform path manipulation
+  path: ^1.9.1
+  
+  # Cryptographic hash functions (MD5, SHA, etc.)
+  crypto: ^3.0.5
+  
+  # Device information (model, OS version, etc.)
+  device_info_plus: ^12.0.0
+
+  package_info_plus: ^9.0.0
+
+  # Google ML Kit for face detection
+  google_mlkit_face_detection: ^0.13.1
+  
+  # TensorFlow Lite for Flutter - ML model inference
+  tflite_flutter: ^0.12.1
+  
+  # Camera plugin for video/photo capture and ML processing
+  camera: ^0.11.0+2
+
+  # Firebase core SDK - required for all Firebase services
+  firebase_core: ^4.3.0
+  
+  # Firebase Realtime Database for real-time data synchronization
+  firebase_database: ^12.1.1
+
+# ============================================================================
+# Development Dependencies
+# ============================================================================
+# Dependencies only needed for development and testing, not included in production
+dev_dependencies:
+  # Flutter testing framework
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  # Static analysis rules for maintaining code quality
+  flutter_lints: ^6.0.0
+
+# ============================================================================
+# Flutter Configuration
+# ============================================================================
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # ----------------------------------------------------------------------------
+  # Assets Configuration
+  # ----------------------------------------------------------------------------
+  # To add assets to your application, add an assets section, like this:
+  # Assets are files bundled with the application for runtime access
+  assets:
+    # Application logo image
+    - lib/assets/images/logo.png
+    
+    # TensorFlow Lite model for face recognition (MobileFaceNet architecture)
+    - lib/assets/models/mobilefacenet.tflite
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # ----------------------------------------------------------------------------
+  # Custom Fonts Configuration
+  # ----------------------------------------------------------------------------
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

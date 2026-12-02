@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "943068744844",
+    "firebase_url": "https://eventpass-application-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "eventpass-application",
+    "storage_bucket": "eventpass-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943068744844:android:99b7255bf15e2d37a0ffa9",
+        "android_client_info": {
+          "package_name": "com.example.eventpass_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdYBp2aJzh-B49zA5Zo_JA4t7Bibsoomo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943068744844:android:a72516abc32e701ca0ffa9",
+        "android_client_info": {
+          "package_name": "dev.ai.eventpass.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdYBp2aJzh-B49zA5Zo_JA4t7Bibsoomo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
